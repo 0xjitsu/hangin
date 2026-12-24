@@ -1,4 +1,51 @@
-# Hangin
+<div align="center">
+
+# 🌬️ Hangin · The air you are breathing now
+
+**Hourly PM2.5, PM10 and ozone for any Philippine city, now and for the next 24 hours, with plain advice for every group.**
+
+
+[![Open the live app](https://img.shields.io/badge/open-live_app-2f81f7?style=for-the-badge&labelColor=0d1117)](https://hangin-ph.vercel.app)
+<br>
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-2ea44f?style=flat-square&labelColor=0d1117)](LICENSE)
+[![Data](https://img.shields.io/badge/Open--Meteo-1f6feb?style=flat-square&labelColor=0d1117)](https://open-meteo.com/)
+[![Scale](https://img.shields.io/badge/US_EPA_AQI-6f42c1?style=flat-square&labelColor=0d1117)](#-where-the-thresholds-come-from)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&labelColor=0d1117)](https://www.typescriptlang.org)
+[![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&labelColor=0d1117)](https://vitejs.dev)
+[![Public good](https://img.shields.io/badge/public--good-0b7d70?style=flat-square&labelColor=0d1117)](#-how-to-use)
+[![English and Tagalog](https://img.shields.io/badge/EN_%2F_Tagalog-f0a500?style=flat-square&labelColor=0d1117)](#-how-to-use)
+
+[▶️ Preview](#preview) · [📸 Screenshots](#-screenshots) · [🚀 How to Use](#-how-to-use) · [🤖 For AI Agents](#-for-ai-agents)
+
+</div>
+
+<a id="preview"></a>
+
+## ▶️ Preview
+
+<div align="center">
+
+<img src="docs/media/showcase.gif" width="800" alt="Animated tour of Hangin: searching for a city and seeing PM2.5, PM10 and ozone values with their categories and advice.">
+
+</div>
+
+## 📸 Screenshots
+
+<table>
+  <tr>
+    <td align="center" width="50%"><img src="docs/media/desktop.jpg" alt="Hangin on desktop: city search and current PM2.5, PM10 and ozone cards for Manila."></td>
+    <td align="center" width="50%"><img src="docs/media/mobile.jpg" width="240" alt="Hangin on a phone."></td>
+  </tr>
+  <tr>
+    <td align="center"><b>🫁 See the air right now</b><br><sub>Current PM2.5, PM10 and ozone, each with its AQI category.</sub></td>
+    <td align="center"><b>📱 Mobile-first, down to 320 px</b><br><sub>Search a city or use your location; switch to Tagalog.</sub></td>
+  </tr>
+</table>
+
+---
+
+## Hangin
 
 **Hangin: ang hangin na nilalanghap mo ngayon.** (The air you're breathing now.)
 
@@ -58,3 +105,37 @@ No donation page yet.
 
 ## License
 MIT
+
+## 🚀 How to Use
+
+### ⚡ Quick Start
+
+```bash
+git clone https://github.com/0xjitsu/hangin.git
+cd hangin
+npm install
+npm run dev          # local dev server
+```
+Or just open the live app: https://hangin-ph.vercel.app
+
+### 🧭 Workflows
+
+1. 🏙️ **Search for a city** from the list of 60 Philippine cities, or tap **Use my location**.
+2. 📊 **Read the cards.** PM2.5, PM10 and ozone, each labelled with its US EPA AQI category and compared with the WHO 2021 guideline.
+3. 👨‍👩‍👧 **Check the advice** for kids, elders, pregnant women, people with asthma / lung / heart disease, and everyone else.
+4. 🕒 **Look ahead 24 hours** with the hourly bar strips (or the text table), then switch to Tagalog if you like.
+
+## 🤖 For AI Agents
+
+- Start with this README, especially **Where the thresholds come from** and **Limits (please read)**.
+- Thresholds live in `src/data/thresholds.json`, each with a source URL; cities live in `src/data/cities.json`.
+- Checks: `npm run lint`, `npm run build`, `npm run smoke`.
+- README media lives in `docs/media/` (showcase GIF and screenshots).
+
+<div align="center">
+
+**Breathe easy, know the air. 🌬️**
+
+Made by [Berna Misa](https://github.com/0xjitsu)
+
+</div>
